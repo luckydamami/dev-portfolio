@@ -128,10 +128,10 @@ function ExperienceCard({ experience }) {
   return (
     <article
       ref={ref}
-      className="group grid overflow-hidden rounded-2xl border border-border bg-white lg:grid-cols-[340px_minmax(0,1fr)]"
+      className="group grid rounded-2xl border border-border bg-white lg:grid-cols-[340px_minmax(0,1fr)] lg:items-start lg:gap-6 lg:border-0"
     >
       {/* Left: company details (paper panel) */}
-      <aside className="relative min-w-0 border-b border-border bg-paper p-7 sm:p-9 lg:border-b-0 lg:border-r">
+      <aside className="relative min-w-0 overflow-hidden rounded-t-2xl border-b border-border bg-paper p-7 sm:p-9 lg:sticky lg:top-[110px] lg:rounded-2xl lg:border lg:pb-7">
         <span
           aria-hidden="true"
           className="absolute inset-x-0 top-0 h-1 bg-accent lg:inset-y-0 lg:left-0 lg:right-auto lg:h-auto lg:w-1"
@@ -174,7 +174,7 @@ function ExperienceCard({ experience }) {
       </aside>
 
       {/* Right: role, work done, tech */}
-      <div className="min-w-0 p-7 sm:p-9 lg:p-12">
+      <div className="min-w-0 border-border p-7 sm:p-9 lg:rounded-2xl lg:border lg:p-10">
         <h3 className="text-2xl font-bold leading-tight tracking-tight text-ink md:text-3xl">
           {experience.role}
         </h3>
@@ -226,7 +226,7 @@ function ExperienceCard({ experience }) {
             );
           })}
         </ul>
-        <DocumentLink document={experience.document} />
+        <DocumentLink document={experience.document} compact />
       </div>
     </article>
   );

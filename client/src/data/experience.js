@@ -7,7 +7,7 @@ export const experiences = [
     duration: "July 2026 – September 2026",
     type: "Internship",
     document: {
-      label: "View Internship Certificate",
+      label: "View Certificate",
       file: "internship-certificate.pdf",
     },
     description:

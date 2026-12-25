@@ -64,7 +64,7 @@ function EducationSection() {
                   {item.location}
                 </p>
               </div>
-              <DocumentLink document={item.document} />
+              <DocumentLink document={item.document} compact />
             </article>
           ))}
         </div>
