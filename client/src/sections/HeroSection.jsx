@@ -13,9 +13,8 @@ const technologies = [
   "Node.js",
   "Express.js",
   "MongoDB",
-  "PHP",
-  "Laravel",
   "C++",
+  "DSA",
   "Problem Solving",
 ];
 
@@ -49,7 +48,7 @@ function HeroSection() {
             id="hero-heading"
             className="text-4xl font-bold leading-tight tracking-tight text-ink sm:text-5xl xl:text-6xl"
           >
-            Lucky Damami
+            Lucky
             <span className="text-accent">.</span>
           </h1>
 
@@ -64,9 +63,9 @@ function HeroSection() {
           {/* Description */}
           <p className="mt-5 max-w-xl text-base leading-7 text-muted sm:leading-8">
             I build responsive web applications and REST APIs using the MERN
-            stack. With hands-on internship experience in client projects, I
-            also work with PHP and Laravel and practice problem solving using
-            C++.
+            stack. I sharpen my problem-solving skills by practicing data
+            structures and algorithms (DSA) in C++. I’m also exploring how AI
+            can help with everyday coding tasks.
           </p>
 
           {/* ================= Recruiter Actions ================= */}
@@ -159,7 +158,7 @@ function HeroSection() {
                 {!imageFailed ? (
                   <img
                     src={profileImage}
-                    alt="Lucky Damami, Full Stack Developer"
+                    alt="Lucky, Full Stack Developer"
                     width={800}
                     height={800}
                     fetchPriority="high"
@@ -170,7 +169,7 @@ function HeroSection() {
                   <div className="flex h-full flex-col items-center justify-center gap-3 text-slate-500">
                     <UserRound size={88} strokeWidth={1} aria-hidden="true" />
 
-                    <span className="text-sm font-medium">Lucky Damami</span>
+                    <span className="text-sm font-medium">Lucky</span>
                   </div>
                 )}
               </div>
@@ -195,7 +194,7 @@ function HeroSection() {
               </p>
 
               <p className="mt-1 text-xs font-medium text-accent">
-                MERN · PHP · Laravel
+                MERN Stack Development
               </p>
             </div>
           </div>

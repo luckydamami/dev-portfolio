@@ -18,7 +18,8 @@ export const certifications = [
     name: "Programming Foundation",
     provider: "Sugyanam Institute",
     description:
-      "Seven-month programming foundation training covering HTML, CSS, C, C++, Java and other programming fundamentals.",
+      "Programming fundamentals in C, C++ and Java, along with web development using HTML and CSS.",
+    document: { label: "View Certificate", file: "sugyanam-certificate.pdf" },
     category: "Programming",
   },
 ];

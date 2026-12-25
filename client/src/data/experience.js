@@ -6,6 +6,10 @@ export const experiences = [
     location: "Ajmer",
     duration: "July 2026 – September 2026",
     type: "Internship",
+    document: {
+      label: "View Internship Certificate",
+      file: "internship-certificate.pdf",
+    },
     description:
       "Completed a three-month development internship and gained exposure to client-based software development projects and practical development workflows.",
     contributions: [

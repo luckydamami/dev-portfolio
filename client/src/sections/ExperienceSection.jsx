@@ -18,6 +18,7 @@ import {
 } from "react-icons/si";
 import SectionHeading from "../components/ui/SectionHeading.jsx";
 import { experiences } from "../data/experience.js";
+import DocumentLink from "../components/ui/DocumentLink.jsx";
 
 /* Contribution icons: experience.js me `icon: "server" | "layout" | "code"` do */
 const contributionIcons = {
@@ -225,6 +226,7 @@ function ExperienceCard({ experience }) {
             );
           })}
         </ul>
+        <DocumentLink document={experience.document} />
       </div>
     </article>
   );

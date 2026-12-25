@@ -1,4 +1,5 @@
-import { Award, ExternalLink, BadgeCheck } from "lucide-react";
+import { Award, BadgeCheck } from "lucide-react";
+import DocumentLink from "../components/ui/DocumentLink.jsx";
 import SectionHeading from "../components/ui/SectionHeading.jsx";
 import { certifications } from "../data/certifications.js";
 
@@ -21,7 +22,7 @@ function CertificationsSection() {
           {certifications.map((certificate) => (
             <article
               key={certificate.id}
-              className="group rounded-2xl border border-border bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-accent/40 hover:shadow-sm"
+              className="group flex flex-col rounded-2xl border border-border bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-accent/40 hover:shadow-sm"
             >
               <div className="flex items-center justify-between">
                 <div className="rounded-xl bg-accent/10 p-3 text-accent">
@@ -47,6 +48,7 @@ function CertificationsSection() {
               <p className="mt-4 min-h-16 text-sm leading-7 text-muted">
                 {certificate.description}
               </p>
+              <DocumentLink document={certificate.document} />
             </article>
           ))}
         </div>

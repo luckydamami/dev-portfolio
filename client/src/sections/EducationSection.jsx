@@ -2,6 +2,7 @@ import { GraduationCap, CalendarDays, MapPin } from "lucide-react";
 
 import SectionHeading from "../components/ui/SectionHeading.jsx";
 import { education } from "../data/education.js";
+import DocumentLink from "../components/ui/DocumentLink.jsx";
 
 function EducationSection() {
   return (
@@ -22,7 +23,7 @@ function EducationSection() {
           {education.map((item) => (
             <article
               key={item.id}
-              className={`rounded-2xl border p-6 transition hover:-translate-y-1 hover:border-accent/40 ${
+              className={`flex flex-col rounded-2xl border p-6 transition hover:-translate-y-1 hover:border-accent/40 ${
                 item.level === "Graduation"
                   ? "border-accent/30 bg-paper"
                   : "border-border bg-white"
@@ -52,7 +53,7 @@ function EducationSection() {
                 {item.description}
               </p>
 
-              <div className="mt-7 space-y-3 border-t border-border pt-5">
+              <div className="mt-7 grow space-y-3 border-t border-border pt-5">
                 <p className="flex items-center gap-2 text-xs text-muted">
                   <CalendarDays size={15} />
                   {item.year}
@@ -63,6 +64,7 @@ function EducationSection() {
                   {item.location}
                 </p>
               </div>
+              <DocumentLink document={item.document} />
             </article>
           ))}
         </div>
